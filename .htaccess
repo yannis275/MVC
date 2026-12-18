@@ -1,0 +1,9 @@
+# Activation du module de réécriture
+RewriteEngine On
+
+# Ignore les fichiers et dossiers réels
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Transformation de l’URL « propre » en variable GET pour PHP
+RewriteRule ^([a-zA-Z0-9_-]+)$ index.php?uri=$1 [L,QSA]

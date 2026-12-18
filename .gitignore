@@ -1,0 +1,11 @@
+# Variables d'environnement
+.env
+
+# Dépendances Composer
+/vendor/
+
+# Fichiers temporaires
+*.log
+
+# Configuration de l'éditeur
+.vscode/
